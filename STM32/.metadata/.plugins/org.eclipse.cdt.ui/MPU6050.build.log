@@ -1,0 +1,24 @@
+14:37:11 **** Incremental Build of configuration Debug for project MPU6050 ****
+make -j20 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L4S5xx -c -I../Core/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc -I../Drivers/STM32L4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c:300:1: warning: "/*" within comment [-Wcomment]
+  300 | /* USER CODE END 4 */
+      |  
+../Core/Src/main.c: In function '_write':
+../Core/Src/main.c:298:1: warning: control reaches end of non-void function [-Wreturn-type]
+  298 | }
+      | ^
+arm-none-eabi-gcc -o "MPU6050.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\TinyML_Workspace\TinyML\STM32\MPU6050\STM32L4S5VITX_FLASH.ld" --specs=nosys.specs -Wl,-Map="MPU6050.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: MPU6050.elf
+ 
+arm-none-eabi-size  MPU6050.elf 
+arm-none-eabi-objdump -h -S MPU6050.elf  > "MPU6050.list"
+   text	   data	    bss	    dec	    hex	filename
+  24572	    104	   2176	  26852	   68e4	MPU6050.elf
+Finished building: default.size.stdout
+ 
+Finished building: MPU6050.list
+ 
+
+14:37:12 Build Finished. 0 errors, 2 warnings. (took 739ms)
+
