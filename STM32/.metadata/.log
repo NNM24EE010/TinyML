@@ -178,3 +178,112 @@ java.io.IOException: Error opening \\.\COM4 (5)
 
 !ENTRY org.eclipse.cdt.core 1 0 2026-08-28 14:40:01.344
 !MESSAGE Indexed 'IMU_Aquizition' (30 sources, 95 headers) in 1.65 sec: 9,309 declarations; 71,786 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.0025%)
+!SESSION 2026-08-29 09:02:05.821 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-08-29 09:02:13.333
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-08-29 09:02:13.334
+!MESSAGE Log4j2 initialized with config file D:\TinyML_Workspace\TinyML\STM32\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-08-29 09:02:16.896
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-08-29 09:44:36.498
+!MESSAGE Indexed 'IMU_inference' (30 sources, 95 headers) in 1.9 sec: 9,309 declarations; 71,786 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.0025%)
+!SESSION 2026-08-29 10:16:18.047 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  D:\TinyML_Backup\TinyML-main\STM32\IMU_MLP_Inference_RealTime\.project
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 D:\TinyML_Backup\TinyML-main\STM32\IMU_MLP_Inference_RealTime\.project
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-08-29 10:16:20.904
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-08-29 10:16:20.904
+!MESSAGE Log4j2 initialized with config file D:\TinyML_Workspace\TinyML\STM32\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-08-29 10:16:24.746
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-08-29 10:16:27.102
+!MESSAGE Indexed 'IMU_MLP_Inference_RealTime' (28 sources, 167 headers) in 2.15 sec: 22,368 declarations; 84,785 references; 10 unresolved inclusions; 1,631 syntax errors; 4,384 unresolved names (3.9%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-08-29 10:17:13.404
+!MESSAGE Indexed 'IMU_MLP_Inference_RealTime' (28 sources, 167 headers) in 3.47 sec: 22,374 declarations; 90,833 references; 3 unresolved inclusions; 47 syntax errors; 171 unresolved names (0.15%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-08-29 10:17:21.158
+!MESSAGE Indexed 'IMU_MLP_Inference_RealTime' (28 sources, 167 headers) in 2.66 sec: 22,374 declarations; 90,833 references; 3 unresolved inclusions; 47 syntax errors; 171 unresolved names (0.15%)
+
+!ENTRY org.eclipse.remote.console 4 0 2026-08-29 10:22:43.582
+!MESSAGE Error opening \\.\COM4 (5)
+!STACK 0
+java.io.IOException: Error opening \\.\COM4 (5)
+	at org.eclipse.cdt.serial.SerialPort.open0(Native Method)
+	at org.eclipse.cdt.serial.SerialPort.open(SerialPort.java:316)
+	at org.eclipse.remote.serial.core.SerialPortCommandShell.<init>(SerialPortCommandShell.java:34)
+	at org.eclipse.remote.serial.core.SerialPortConnection.getCommandShell(SerialPortConnection.java:97)
+	at org.eclipse.remote.internal.console.TerminalConsoleConnector$1.run(TerminalConsoleConnector.java:140)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.remote.console 4 0 2026-08-29 10:22:43.607
+!MESSAGE Error opening \\.\COM4 (5)
+!STACK 0
+java.io.IOException: Error opening \\.\COM4 (5)
+	at org.eclipse.cdt.serial.SerialPort.open0(Native Method)
+	at org.eclipse.cdt.serial.SerialPort.open(SerialPort.java:316)
+	at org.eclipse.remote.serial.core.SerialPortCommandShell.<init>(SerialPortCommandShell.java:34)
+	at org.eclipse.remote.serial.core.SerialPortConnection.getCommandShell(SerialPortConnection.java:97)
+	at org.eclipse.remote.internal.console.TerminalConsoleConnector$1.run(TerminalConsoleConnector.java:140)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.remote.console 4 0 2026-08-29 10:22:43.610
+!MESSAGE Error opening \\.\COM4 (5)
+!STACK 0
+java.io.IOException: Error opening \\.\COM4 (5)
+	at org.eclipse.cdt.serial.SerialPort.open0(Native Method)
+	at org.eclipse.cdt.serial.SerialPort.open(SerialPort.java:316)
+	at org.eclipse.remote.serial.core.SerialPortCommandShell.<init>(SerialPortCommandShell.java:34)
+	at org.eclipse.remote.serial.core.SerialPortConnection.getCommandShell(SerialPortConnection.java:97)
+	at org.eclipse.remote.internal.console.TerminalConsoleConnector$1.run(TerminalConsoleConnector.java:140)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.core.jobs 2 2 2026-08-29 10:26:07.955
+!MESSAGE Job found still running after platform shutdown.  Jobs should be canceled by the plugin that scheduled them during shutdown: org.eclipse.remote.internal.console.TerminalConsoleConnector$2 RUNNING
+	 at java.base/java.lang.Thread.sleep0(Native Method)
+	 at java.base/java.lang.Thread.sleep(Thread.java:509)
+	 at org.eclipse.cdt.serial.SerialPort.close(SerialPort.java:351)
+	 at org.eclipse.remote.serial.core.SerialPortCommandShell.destroy(SerialPortCommandShell.java:41)
+	 at org.eclipse.remote.internal.console.TerminalConsoleConnector$2.run(TerminalConsoleConnector.java:178)
+	 at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.core.jobs 2 2 2026-08-29 10:26:07.956
+!MESSAGE Job found still running after platform shutdown.  Jobs should be canceled by the plugin that scheduled them during shutdown: org.eclipse.remote.internal.console.TerminalConsoleConnector$2 RUNNING
+	 at org.eclipse.remote.serial.core.SerialPortCommandShell.destroy(SerialPortCommandShell.java:39)
+	 at org.eclipse.remote.internal.console.TerminalConsoleConnector$2.run(TerminalConsoleConnector.java:178)
+	 at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+!SESSION 2026-08-29 11:03:01.425 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-08-29 11:03:04.279
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-08-29 11:03:04.281
+!MESSAGE Log4j2 initialized with config file D:\TinyML_Workspace\TinyML\STM32\.metadata\.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-08-29 11:03:08.095
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-08-29 11:04:40.271
+!MESSAGE Indexed 'Nano_Acqusition' (30 sources, 95 headers) in 1.96 sec: 9,309 declarations; 71,786 references; 0 unresolved inclusions; 1 syntax errors; 2 unresolved names (0.0025%)
